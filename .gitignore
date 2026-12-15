@@ -1,0 +1,33 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Embedded H2 database runtime files
+data/
+
+# Optional local root override config (do not ignore src/main/resources/config.properties)
+/config.properties
+
+# Logs & crash dumps
+*.log
+hs_err_pid*
+
+# IDEs & Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
